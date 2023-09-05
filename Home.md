@@ -1,1 +1,1 @@
-Welcome to the alurageek wiki!
+[teste](https://www.google.com/)
